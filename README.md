@@ -24,37 +24,19 @@ ___
 <h4 align:"left"> $ code.log </h4>
 
 <!--START_SECTION:waka-->
-📊 **This Week I Spent My Time On** 
 
-```text
-🕑︎ Time Zone: Asia/Kolkata
+```txt
+From: 14 November 2026 - To: 01 December 2026
 
-🔥 Editors: 
-No Activity Tracked This Week
+Total Time: 2 hrs 14 mins
 
-💻 Operating System: 
-No Activity Tracked This Week
+YAML       54 mins               ██████████░░░░░░░░░░░░░░░   40.26 %
+Lua        40 mins               ███████▒░░░░░░░░░░░░░░░░░   29.94 %
+Python     18 mins               ███▓░░░░░░░░░░░░░░░░░░░░░   14.05 %
+Markdown   16 mins               ███░░░░░░░░░░░░░░░░░░░░░░   12.01 %
+C          5 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.74 %
 ```
 
-🤖 **AI Coding This Week** 
-
-```text
-No AI Coding Activity Tracked This Week
-```
-
-**I Mostly Code in Shell** 
-
-```text
-Shell                    5 repos             ██████████████░░░░░░░░░░░   55.56 % 
-C                        2 repos             ██████░░░░░░░░░░░░░░░░░░░   22.22 % 
-JavaScript               1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-Lua                      1 repo              ███░░░░░░░░░░░░░░░░░░░░░░   11.11 % 
-```
-
-
-
-
- Last Updated on 01/12/2026 14:40:45 UTC
 <!--END_SECTION:waka-->
 <!--START_SECTION:devmetrics-->
 <!--END_SECTION_SECTION:devmetrics-->
