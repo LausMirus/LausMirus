@@ -20,6 +20,7 @@ ___
 
 ___
 
+<p align:"center">
 
 <h4 align:"left"> $ code.log </h4>
 
@@ -48,7 +49,7 @@ C          5 mins                ▓░░░░░░░░░░░░░░�
 [![LausMirus's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=LausMirus&theme=high-contrast)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 -->
-
+</p>
 ___
 
 
