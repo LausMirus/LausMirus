@@ -65,6 +65,15 @@ Lua                      1 repo              ███░░░░░░░░�
 
 -->
 
+___
+
+
+## Contribution Activity
+
+![LausMirus Contribution Graph](https://github.pumbas.net/api/contributions/lausmirus?colour=FFFFFF&bgColour=000000&dotColour=FFFFFF&days=30)
+
+____
+
 <p align="center">
 <img src="https://github-readme-stats-pi-liard-27.vercel.app/api?username=LausMirus&show_icons=true&theme=github_dark&bg_color=000000&border_color=FFFFFF&hide_border=false&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" width="48%"/>
   
