@@ -20,7 +20,7 @@ ___
 
 ___
 
-<p align:"center">
+<p align:"center" width="80%" >
 
 <h4 align:"left"> $ code.log </h4>
 
