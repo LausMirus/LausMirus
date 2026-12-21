@@ -25,6 +25,7 @@ jobs:
           SHOW_TOTAL: true
           LANG_COUNT: 10
           BLOCKS: "░▒▓█"
+          IGNORED_LANGUAGES: YAML JSON TOML MARKDOWN # optional
 
       # Anmol action: development environment statistics
      # - name: Update OS and Editor statistics
