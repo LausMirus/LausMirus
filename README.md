@@ -27,15 +27,16 @@ ___
 <!--START_SECTION:waka-->
 
 ```txt
-From: 14 November 2026 - To: 20 December 2026
+From: 14 November 2026 - To: 21 December 2026
 
-Total Time: 2 hrs 41 mins
+Total Time: 3 hrs 1 min
 
-Lua        40 mins               ██████▒░░░░░░░░░░░░░░░░░░   24.88 %
-Python     18 mins               ███░░░░░░░░░░░░░░░░░░░░░░   11.67 %
-Markdown   16 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   09.98 %
-CSS        5 mins                █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 %
-C          5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.11 %
+Lua          51 mins               ███████░░░░░░░░░░░░░░░░░░   28.22 %
+Python       18 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.38 %
+Markdown     16 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.88 %
+CSS          8 mins                █▒░░░░░░░░░░░░░░░░░░░░░░░   04.77 %
+Vim Script   5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   03.22 %
+C            5 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
 ```
 
 <!--END_SECTION:waka-->
